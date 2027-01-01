@@ -4,18 +4,6 @@ ANIMEVERSE is a local-first React + Vite web application that uses your laptop's
 
 
 
- 
-
-
-
-Open **http://localhost:5173/** in Chrome or Edge.
-
-For a production build:
-```powershell
-npm.cmd run build
-npm.cmd run preview
-```
-
 ## Camera Permissions & Privacy
 
 - All webcam frames, MediaPipe WASM models (`public/mediapipe/`), and Canvas 2D rendering run **100% locally in your browser**.
