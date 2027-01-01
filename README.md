@@ -6,13 +6,7 @@ ANIMEVERSE is a local-first React + Vite web application that uses your laptop's
 
  
 
-## Installation & Startup (Windows PowerShell)
 
-```powershell
-cd c:\Users\rahul.pandey\OneDrive\Desktop\animeverse
-npm.cmd install
-npm.cmd run dev
-```
 
 Open **http://localhost:5173/** in Chrome or Edge.
 
